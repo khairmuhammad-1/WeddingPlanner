@@ -1,0 +1,226 @@
+/* style.css - white + gold + pink theme */
+
+/* Color variables */
+:root{
+  --gold: #CDA434;
+  --pink: #EBA9C7;
+  --pink-2: #F3C8D6;
+  --muted: #6c6c6c;
+  --bg: #fff;
+}
+
+/* Reset body */
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: #222;
+  padding-top: 76px;
+  background: linear-gradient(9135deg, pink, rgb(152, 193, 201));
+  
+   /* space for fixed navbar */
+}
+
+/* Navbar */
+.navbar .brand-text{
+  font-weight:700;
+  color: var(--gold);
+  font-size: 2.05rem;
+}
+.logo{ height:36px; font-size: 50px;  }
+
+/* Hero */
+.hero-section{
+  min-height: 80vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background-image: linear-gradient(180deg, rgba(255,255,255,0.55), rgba(255,255,255,0.6)), url('../images/hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  text-align:center;
+  background-image: url(imgs1/elegant-watercolor-floral-frame-with-roses-blue-leaves_1066938-1224.avif);
+
+}
+.hero-overlay{
+  position:absolute; inset:0; background: linear-gradient(0deg, rgba(255,255,255,0.2), rgba(255,255,255,0.15));
+}
+.hero-content{ z-index:2; max-width:900px; }
+
+/* Buttons */
+.btn-gold{ background: var(--gold); border: 1px solid rgba(0,0,0,0.06); }
+.btn-outline-pink{ border: 2px solid var(--pink); color: var(--pink); background: transparent; }
+.btn-outline-pink:hover{ background: var(--pink); color: #000000; }
+
+
+/* Section titles */
+.section-title{
+  font-weight:700;
+  color: #111;
+  margin-bottom: .5rem;
+}
+
+/* About list */
+.about-list{ list-style: none; padding-left:0 }
+.about-list li{ position: relative; padding-left: 22px; margin-bottom: .4rem; color: var(--muted); }
+.about-list li:before{ content:"\f00c"; font-family: "Font Awesome 6 Free"; font-weight:900; position:absolute; left:0; color:var(--gold) }
+#about{
+  
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+  
+  
+  
+}
+#color{
+
+  background-image: url(imgs1/images\ \(10\).jfif);
+  background-size: contain;
+}
+/* Service card */
+.service-card{ border: 0; box-shadow: 0 6px 18px rgba(0,0,0,0.04); border-radius: 12px; }
+.service-card i{ color: var(--pink); }
+#div-service-decoration{
+  color: rgb(223, 108, 127);
+}
+#services{
+  
+  background-size: cover; 
+  height: auto;
+}
+.div-size{
+  width: 330px;
+  height: 330px;
+  margin-left: 50px;
+  margin: 20px;
+}
+#div-service-background-img{
+  background-image: url(imgs1/wedding1.jpg);
+  background-size: cover;
+  border-radius: 15px;
+}
+:hover#div-service-background-img{
+  background-color: rgba(255, 105, 180, 0.5);
+  opacity: 100;
+  transition: all 0.4s ease;
+  background-image: url(imgs1/wedding1.jpg);
+  z-index: 2;
+  transform: scale(1.05);
+  transition: 1s;
+  background-size: cover;
+}
+#div-service-background-img2{
+  background-image: url(imgs1/images\ \(5\).jfif);
+  background-size: cover;
+  border-radius: 15px;
+}
+:hover#div-service-background-img2{
+  background-color: rgba(255, 105, 180, 0.5);
+  opacity: 100;
+  transition: all 0.4s ease;
+  background-image: url(imgs1/images\ \(5\).jfif);
+  z-index: 2;
+  transform: scale(1.05);
+  transition: 1s;
+  background-size: cover;
+}
+
+#div-service-background-img3{
+  background-image: url(imgs1/images\ \(8\).jfif);
+  background-size: cover;
+  border-radius: 15px;
+}
+:hover#div-service-background-img3{
+  background:rgba(255, 105, 180, 0.4);
+  overflow: hidden;
+  transition: all 0.4s ease;
+  background-image: url(imgs1/images\ \(8\).jfif);
+  z-index: 2;
+  transform: scale(1.05);
+  transition: 1s;
+  background-size:cover ;
+}
+.text-1{
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+}
+#packages{
+  background-image: url(imgs1/wedding9.jpg);
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+.container{
+  width: 100%;
+  height: auto;
+}
+#gallery{
+  background-image: url(imgs1/wedding3.jpg);
+  background-size: cover;
+  width: 100%;
+  height: 900px;
+}
+#contact{
+  background: linear-gradient(135deg, rgb(43, 168, 184), rgb(191, 152, 201));
+}
+.all-imgs{
+   display: flex;
+  align-items: start;
+  justify-content: space-around;
+  float: left;
+  flex-wrap: wrap;
+  
+}
+.div-section-gallery{
+  margin: 15px;
+}
+.gallery-imgs-1{
+  position: relative;
+  width: 350px;
+  height: 350px;
+  border-radius: 15px;
+  float: left;
+}
+.gallery-imgs-2{
+  position: relative;
+  width: 350px;
+  height: 350px;
+  border-radius: 15px;
+  float: left;
+}
+.gallery-imgs-3{
+  position: relative;
+  width: 350px;
+  height: 350px;
+  border-radius: 15px;
+  float: left;
+}
+.gallery-imgs-4{
+  position: relative;
+  width: 350px;
+  height: 350px;
+  border-radius: 15px;
+  float: left;
+}
+
+/* Gallery */
+.gallery-thumb img{ transition: transform .25s ease; }
+.gallery-thumb img:hover{ transform: scale(1.03); }
+
+/* Forms */
+.form-label{ font-weight:600; font-size: .95rem; }
+.card{ border-radius: 12px; }
+
+/* Footer */
+footer{ background: transparent; }
+
+/* Responsive tweaks */
+@media (max-width: 576px){
+  .display-4{ font-size: 1.6rem; }
+  .hero-section{ min-height: 50vh; padding: 40px 12px; }
+}
+
+/* small visual polish */
+.modal-content { border-radius: 12px; }

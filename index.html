@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dream Day — Wedding Planners</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Leaflet (map) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="90" tabindex="0">
+
+  <!-- NAVBAR -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <img src="images/logo.png" alt="Dream Day" class="logo me-2" onerror="this.style.display='none'">
+        <span class="brand-text">Dream Day</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navCollapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-outline-pink btn-sm" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+          </li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-gold btn-sm text-black" data-bs-toggle="modal" data-bs-target="#registerModal">Register</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero-section d-flex align-items-center">
+    <div class="hero-overlay"></div>
+    <div class="container text-center text-dark hero-content">
+      <h1 class="display-4 fw-bold">Dream Day — We Plan, You Celebrate</h1>
+      <p class="lead">Elegant weddings crafted with love. Full planning, decoration, catering, photography & more.</p>
+      <div class="mt-3">
+        <a class="btn btn-lg btn-gold me-2" href="#contact">Get Quote</a>
+        <a class="btn btn-lg btn-outline-pink" href="#gallery">See Our Work</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ABOUT -->
+     <section id="color">
+    <section id="about" class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h2 class="section-title">About Dream Day</h2>
+            <p class="text-muted">Dream Day is dedicated to turning your wedding vision into reality. We provide end-to-end wedding planning services with personalized attention to detail.</p>
+            <ul class="about-list">
+              <li>Personal wedding planner</li>
+              <li>Custom décor & theme design</li>
+              <li>Vendor coordination and logistics</li>
+            </ul>
+            <p class="small text-muted mb-0">8+ years of experience • Trusted vendors • Excellent reviews</p>
+          </div>
+          <div class="col-lg-6">
+            <img src="images/about.jpg" alt="About" class="img-fluid rounded shadow-sm" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="bg-light">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="section-title">Our Services</h2>
+          <p class="text-muted">Comprehensive wedding services tailored to your needs.</p>
+        </div>
+
+        <div id="div-service-decoration" class="row g-4 " >
+          <div class="div-size">
+            <div class="card h-100 service-card">
+              <div id="div-service-background-img" class="card-body text-center
+                btn btn-lg btn-outline-pink ">
+                <i class="fa-solid fa-seedling fa-2x mb-3"></i>
+                <h3 class="text-white">Decoration & Theme</h3>
+                <p class="text-white">Venue styling, floral arrangements and lighting.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="div-size">
+            <div class="card h-100 service-card">
+              <div id="div-service-background-img2" class="card-body text-center
+                btn btn-lg btn-outline-pink">
+                
+                <i class="fa-solid fa-utensils fa-2x mb-3"></i>
+                <h3 class="text-black">Catering</h3>
+                <p class="text-1">Custom menus, tasting sessions and service staff.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="div-size">
+            <div class="card h-100 service-card">
+              <div id="div-service-background-img3" class="card-body text-center btn btn-lg btn-outline-pink">
+                
+                <i class="fa-solid fa-camera-retro fa-2x mb-3"></i>
+                <h3>Photography & Video</h3>
+                <p class="text-black">Full-day coverage, albums and cinematic videos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+     </section>
+    
+
+
+     <!-- PACKAGES -->
+    <section id="packages">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2>Packages</h2>
+          <p class="text-muted">Three starter packages — can be customized.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-primary">
+              <div class="card-body text-center">
+                <h5 class="card-title">Silver</h5>
+                <p class="card-text">Basic planning + day-of coordination.</p>
+                <p class="h3">PKR 150,000</p>
+                <a class="btn btn-primary" href="#contact" role="button">Select</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-lg">
+              <div class="card-body text-center">
+                <h5 class="card-title">Gold</h5>
+                <p class="card-text">Full planning, decoration and photography.</p>
+                <p class="h3">PKR 350,000</p>
+                <a class="btn btn-primary" href="#contact" role="button">Select</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-primary">
+              <div class="card-body text-center">
+                <h5 class="card-title">Platinum</h5>
+                <p class="card-text">Full service + premium vendors + custom design.</p>
+                <p class="h3">PKR 650,000</p>
+                <a class="btn btn-primary" href="#contact" role="button">Select</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div class="container">
+        <div class="text-center ">
+          <h2 class="section-title">Gallery</h2>
+          <p class="text-black">A selection from our recent weddings.</p>
+        </div>
+
+        <div class="all-imgs" class="row g-3">
+          <div class="div-section-gallery">
+            <a class="gallery-thumb d-block" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="images/gallery1.jpg">
+              <img src="imgs1/weeding5.jpg" alt="gallery1" class="gallery-imgs-1">
+            </a>
+          </div>
+
+          <div class="div-section-gallery">
+            <a class="gallery-thumb d-block" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="images/gallery2.jpg">
+              <img src="imgs1/wedding5.jpg" alt="gallery2"  class="gallery-imgs-2">
+            </a>
+          </div>
+
+          <div class="div-section-gallery">
+            <a class="gallery-thumb d-block" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="images/gallery1.jpg">
+              <img src="imgs1/wedding6.jpg" alt="gallery1" class="gallery-imgs-3">
+            </a>
+          </div>
+
+          <div class="div-section-gallery">
+            <a class="gallery-thumb d-block" data-bs-toggle="modal" data-bs-target="#galleryModal" data-img="images/gallery1.jpg">
+              <img src="imgs1/wedding7.jpg" alt="gallery1" class="gallery-imgs-4">
+            </a>
+          </div>
+          
+          <!-- add more thumbs as you like -->
+        </div>
+      </div>
+
+      <!-- gallery modal -->
+      <div class="modal fade" id="galleryModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content bg-dark">
+            <div class="modal-body p-0">
+              <img id="galleryModalImg" src="" alt="Large view" class="img-fluid w-100">
+            </div>
+            <div class="modal-footer">
+              <button class="btn btn-light" data-bs-dismiss="modal">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="section-title">Contact</h2>
+          <p class="text-muted">Get in touch for a personalized quote.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="card p-3 shadow-sm">
+              <h5>Office</h5>
+              <p class="mb-1"><strong>Dream Day Weddings</strong></p>
+              <p class="text-muted mb-1">Address: 123 Celebration Ave, Karachi (sample address)</p>
+              <p class="mb-1">Phone: +92-300-0000000</p>
+              <p>Email: <a href="mailto:info@dreamday.com">info@dreamday.com</a></p>
+              <p class="text-muted small">Click the map marker to open location in Google Maps.</p>
+            </div>
+
+            <div id="map" class="mt-3 rounded shadow-sm" style="height:320px;"></div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="card p-3 shadow-sm">
+              <h5>Request a Quote</h5>
+              <form id="contactForm" class="needs-validation" novalidate>
+                <div class="mb-2">
+                  <label class="form-label">Full name</label>
+                  <input id="q_name" type="text" class="form-control" required>
+                  <div class="invalid-feedback">Enter your name.</div>
+                </div>
+
+                <div class="mb-2">
+                  <label class="form-label">Email</label>
+                  <input id="q_email" type="email" class="form-control" required>
+                  <div class="invalid-feedback">Enter a valid email.</div>
+                </div>
+
+                <div class="mb-2">
+                  <label class="form-label">Phone</label>
+                  <input id="q_phone" type="tel" class="form-control" required>
+                  <div class="invalid-feedback">Enter a phone number.</div>
+                </div>
+
+                <div class="mb-2">
+                  <label class="form-label">Package</label>
+                  <select id="q_package" class="form-select">
+                    <option>Silver</option>
+                    <option>Gold</option>
+                    <option>Platinum</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label class="form-label">Message</label>
+                  <textarea id="q_message" rows="3" class="form-control" required></textarea>
+                  <div class="invalid-feedback">Write a short message.</div>
+                </div>
+
+                <div class="d-flex justify-content-end">
+                  <button class="btn btn-outline-secondary me-2" type="reset">Reset</button>
+                  <button class="btn btn-gold text-white" type="submit">Send</button>
+                </div>
+              </form>
+
+              <div id="quoteSuccess" class="alert alert-success mt-3 d-none">Thank you — your request has been saved (demo). We'll contact you soon.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-4 text-center text-muted">
+    <div class="container">
+      <p class="mb-1">&copy; <span id="year"></span> Dream Day — Wedding Planners</p>
+      <small>Designed for eProject submission</small>
+    </div>
+  </footer>
+
+  <!-- ===== Modals: Register / Login / Forgot Password ===== -->
+
+  <!-- Register Modal -->
+  <div class="modal fade" id="registerModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4">
+        <div class="modal-header border-0">
+          <h5 class="modal-title">Create an Account</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="registerForm" novalidate>
+            <div class="mb-2">
+              <label class="form-label">Full name</label>
+              <input id="r_name" type="text" class="form-control" required>
+              <div class="invalid-feedback">Enter your name.</div>
+            </div>
+            <div class="mb-2">
+              <label class="form-label">Email</label>
+              <input id="r_email" type="email" class="form-control" required>
+              <div class="invalid-feedback">Enter a valid email.</div>
+            </div>
+            <div class="mb-2">
+              <label class="form-label">Password</label>
+              <input id="r_password" type="password" class="form-control" minlength="6" required>
+              <div class="invalid-feedback">Password must be at least 6 characters.</div>
+            </div>
+            <div class="d-flex justify-content-end">
+              <button class="btn btn-outline-secondary me-2" type="reset">Reset</button>
+              <button class="btn btn-gold text-white" type="submit">Register</button>
+            </div>
+          </form>
+          <div id="regSuccess" class="alert alert-success mt-3 d-none">Registration successful (demo). You can now login.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div class="modal fade" id="loginModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4">
+        <div class="modal-header border-0">
+          <h5 class="modal-title">Login</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="loginForm" novalidate>
+            <div class="mb-2">
+              <label class="form-label">Email</label>
+              <input id="l_email" type="email" class="form-control" required>
+              <div class="invalid-feedback">Enter your email.</div>
+            </div>
+            <div class="mb-2">
+              <label class="form-label">Password</label>
+              <input id="l_password" type="password" class="form-control" required>
+              <div class="invalid-feedback">Enter your password.</div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <a href="#" data-bs-target="#forgotModal" data-bs-toggle="modal" data-bs-dismiss="modal">Forgot password?</a>
+              <div>
+                <button class="btn btn-outline-secondary me-2" type="reset">Reset</button>
+                <button class="btn btn-gold text-white" type="submit">Login</button>
+              </div>
+            </div>
+          </form>
+
+          <div id="loginError" class="alert alert-danger mt-3 d-none">Invalid email or password.</div>
+          <div id="loginSuccess" class="alert alert-success mt-3 d-none">Login successful (demo).</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Forgot Password Modal -->
+  <div class="modal fade" id="forgotModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4">
+        <div class="modal-header border-0">
+          <h5 class="modal-title">Forgot Password</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="forgotForm" novalidate>
+            <div class="mb-2">
+              <label class="form-label">Enter your registered email</label>
+              <input id="f_email" type="email" class="form-control" required>
+              <div class="invalid-feedback">Enter your email.</div>
+            </div>
+            <div class="d-flex justify-content-end">
+              <button class="btn btn-gold text-white" type="submit">Retrieve</button>
+            </div>
+          </form>
+          <div id="forgotResult" class="alert mt-3 d-none"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
